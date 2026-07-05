@@ -1,0 +1,21 @@
+# Executable Binaries
+ngrok
+ngrok.exe
+cloudflared
+cloudflared.exe
+
+# Telemetry/Captured Data Dumps
+credentials.txt
+saved.usernames.txt
+saved.ip.txt
+saved.locations.txt
+saved_locations/
+current_location.txt
+current_location.bak
+ip.txt
+*.log
+
+# Runtime Temporary Files
+index2.html
+index3.html
+sendlink
