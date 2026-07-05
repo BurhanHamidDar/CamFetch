@@ -39,7 +39,7 @@ printf "\e[1;92m | |      | (   ) || |   | |\e[0m\e[1;77m| (      | (         | 
 printf "\e[1;92m | (____/\| )   ( || )   ( |\e[0m\e[1;77m| )      | (____/\   | |   | (____/\| )   ( |\e[0m\n"
 printf "\e[1;92m (_______/|/     \||/     \|\e[0m\e[1;77m|/       (_______/   )_(   (_______/|/     \|\e[0m\n"
 printf " \e[1;93m CamFetch Ver 1.0 \e[0m \n"
-printf " \e[1;77m burhanhamid.in | https://www.instagram.com/let_me_code__ \e[0m \n"
+printf " \e[1;77m burhanhamid.in | instagram.com/let_me_code__ \e[0m \n"
 
 printf "\n"
 
